@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+dist/
+.DS_Store
+.hermes/
+*.log
